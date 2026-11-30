@@ -169,7 +169,7 @@ Restart after changing config:
 | Raspberry Pi Zero 2 W | Likely | Good target. Use 32-bit OS first. |
 | Raspberry Pi 2 | Likely | Use 32-bit OS first. |
 | Raspberry Pi 3 / 3B / 3B+ | Likely | Use 32-bit OS first. |
-| Raspberry Pi 4 | Maybe | Likely at the Linux level, but `pifm` hardware behavior needs testing. |
+| Raspberry Pi 4 | Yes (Tested) | Tested on a Pi 4B. |
 | Raspberry Pi 5 | Unknown / not recommended yet | Pi 5 hardware differs enough that the recovered `pifm` binary should not be assumed to work. |
 
 ## Important note
